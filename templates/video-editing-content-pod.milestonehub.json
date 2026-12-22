@@ -1,0 +1,46 @@
+{
+  "title": "Short-Form Content Pod — Batch #04",
+  "clientCode": "POD-04",
+  "retainerTier": "Content Retainer",
+  "summary": "Approve hooks, rough cuts, and final captioned reels without digging through chat or email threads.",
+  "slaHours": 24,
+  "revisionCapEnabled": true,
+  "milestones": [
+    {
+      "phase": "Batch Prep",
+      "title": "12 Hook Scripts & Angle Matrix",
+      "description": "Confirm talking points and CTA scripts prior to studio recording.",
+      "status": "in_review",
+      "dueLabel": "Monday",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": [
+        {
+          "label": "Script Matrix",
+          "url": "https://example.com/scripts",
+          "kind": "doc"
+        }
+      ]
+    },
+    {
+      "phase": "Editing Pass",
+      "title": "Rough Cuts (Clips 01-06)",
+      "description": "Review pacing, b-roll selects, and sound design before final captions.",
+      "status": "pending",
+      "dueLabel": "Wednesday",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": []
+    },
+    {
+      "phase": "Final Delivery",
+      "title": "Captioned 4K Exports & Thumbnails",
+      "description": "Final sign-off on ready-to-publish vertical video exports.",
+      "status": "pending",
+      "dueLabel": "Friday",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": []
+    }
+  ]
+}

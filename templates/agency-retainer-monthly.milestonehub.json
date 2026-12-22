@@ -1,0 +1,56 @@
+{
+  "title": "Monthly Growth Retainer — Sprint Cycle",
+  "clientCode": "CLIENT-ALPHA",
+  "retainerTier": "Growth Retainer",
+  "summary": "Structured 4-milestone monthly delivery cycle with transparent sign-offs, asset links, and revision tracking.",
+  "slaHours": 48,
+  "revisionCapEnabled": true,
+  "milestones": [
+    {
+      "phase": "Week 1: Alignment",
+      "title": "Campaign Angle Brief & KPI Targets",
+      "description": "Review approved offer positioning, funnel targets, and creative angles before production begins.",
+      "status": "in_review",
+      "dueLabel": "Day 3",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": [
+        {
+          "label": "Strategy Brief",
+          "url": "https://example.com/strategy-brief",
+          "kind": "doc"
+        }
+      ]
+    },
+    {
+      "phase": "Week 2: Production",
+      "title": "Landing Page Wireframe & Copy Deck",
+      "description": "Inspect hero hierarchy, social proof placement, and mobile above-the-fold layout in Figma.",
+      "status": "pending",
+      "dueLabel": "Day 10",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": []
+    },
+    {
+      "phase": "Week 3: Build & QA",
+      "title": "Staging Funnel & Tracking Verification",
+      "description": "Test checkout redirect, pixel events, and mobile speed on the live staging environment.",
+      "status": "pending",
+      "dueLabel": "Day 18",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": []
+    },
+    {
+      "phase": "Week 4: Launch Handoff",
+      "title": "Production Release & Monthly Performance Deck",
+      "description": "Final client sign-off for production deployment and archived sprint deliverables.",
+      "status": "pending",
+      "dueLabel": "Day 26",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": []
+    }
+  ]
+}

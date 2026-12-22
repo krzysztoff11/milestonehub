@@ -1,0 +1,46 @@
+{
+  "title": "Productized SaaS & Automation Build Sprint",
+  "clientCode": "BUILD-07",
+  "retainerTier": "Technical Retainer",
+  "summary": "Milestone sign-off hub for technical agencies shipping automations, dashboards, and MVP builds.",
+  "slaHours": 48,
+  "revisionCapEnabled": true,
+  "milestones": [
+    {
+      "phase": "Milestone 1",
+      "title": "Data Schema & Integration Spec",
+      "description": "Approve API boundaries, webhook triggers, and privacy-first data retention rules.",
+      "status": "in_review",
+      "dueLabel": "Day 3",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": [
+        {
+          "label": "Architecture Spec",
+          "url": "https://example.com/arch-spec",
+          "kind": "doc"
+        }
+      ]
+    },
+    {
+      "phase": "Milestone 2",
+      "title": "Core Backend & Admin Dashboard PR",
+      "description": "Inspect live staging dashboard and verify core automated workflows.",
+      "status": "pending",
+      "dueLabel": "Day 10",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": []
+    },
+    {
+      "phase": "Milestone 3",
+      "title": "Production Deployment & Runbook Handoff",
+      "description": "Confirm UAT checklist passes and approve production release.",
+      "status": "pending",
+      "dueLabel": "Day 15",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": []
+    }
+  ]
+}

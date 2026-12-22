@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="mhGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#0f172a"/>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="url(#mhGrad)" fill-opacity="0.18" stroke="url(#mhGrad)" stroke-width="2.5"/>
+  <path d="M20 20h24M20 32h14" stroke="#e2e8f0" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="22" cy="44" r="5" fill="#10b981"/>
+  <path d="M33 44h11" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M38 30l5 5 10-11" fill="none" stroke="#34d399" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

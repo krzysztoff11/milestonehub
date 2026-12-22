@@ -1,0 +1,46 @@
+{
+  "title": "Web Design & Conversion Launch Portal",
+  "clientCode": "DESIGN-02",
+  "retainerTier": "Fixed-Scope Sprint",
+  "summary": "End-to-end client sign-off portal for high-converting websites and product landing pages.",
+  "slaHours": 24,
+  "revisionCapEnabled": true,
+  "milestones": [
+    {
+      "phase": "Phase 1: Architecture",
+      "title": "Sitemap & Wireframe Sign-Off",
+      "description": "Approve section flow, conversion CTAs, and responsive grid structure.",
+      "status": "in_review",
+      "dueLabel": "Day 4",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": [
+        {
+          "label": "Wireframe Board",
+          "url": "https://example.com/wireframes",
+          "kind": "figma"
+        }
+      ]
+    },
+    {
+      "phase": "Phase 2: Visual Design",
+      "title": "High-Fidelity Desktop & Mobile UI",
+      "description": "Review final typography, color contrast, interactive states, and asset polish.",
+      "status": "pending",
+      "dueLabel": "Day 9",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": []
+    },
+    {
+      "phase": "Phase 3: Development",
+      "title": "Staging Build & Core Web Vitals QA",
+      "description": "Verify responsive breakpoints, form/checkout flows, and Lighthouse scores.",
+      "status": "pending",
+      "dueLabel": "Day 14",
+      "revisionCount": 0,
+      "maxRevisions": 2,
+      "deliverables": []
+    }
+  ]
+}
